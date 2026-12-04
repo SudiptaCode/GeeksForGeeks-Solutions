@@ -1,35 +1,17 @@
-# Directed Graph Cycle
+# detect-cycle-in-a-directed-graph
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
 ## Problem
 
-Given a directed graph with  **V**  vertices, numbered from 0 to V - 1, represented by an adjacency list  **adj[][]**, where adj[u] contains all vertices reachable from vertex u through a directed edge, check whether the graph contains a cycle.
-
- **Note:** The graph may have multiple connected components. Self-loops are allowed, but repeated edges are not allowed.
-
- **Examples:** 
-
-```
-Input: adj[][] = [[1], [2], [0, 3], []]
-
-Output: true
-Explanation: The diagram clearly shows a cycle 0 -> 1 -> 2 -> 0
-```
-
-```
-Input: adj[][] = [[1, 2], [2], [3], []]
-
-Output: false
-Explanation: The graph does not contain any cycle.
-```
+_Description not available._
 
 ## Solution
 
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T15:45:48.109Z  
+**Submitted:** 2026-12-04T06:38:27.450Z  
 
 ```cpp
 
@@ -81,7 +63,6 @@ class Solution {
         return false;
     }
 };
-
 ```
 
 ---
