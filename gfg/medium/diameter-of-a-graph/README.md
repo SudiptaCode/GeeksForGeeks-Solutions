@@ -32,7 +32,7 @@ Explanation: The longest path in the graph is from vertices 2 to vertices 6 (2 -
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T13:26:05.171Z  
+**Submitted:** 2026-12-11T13:28:45.502Z  
 
 ```cpp
 
