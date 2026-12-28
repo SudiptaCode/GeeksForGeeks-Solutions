@@ -1,22 +1,13 @@
-
 class Solution {
-public:
+  public:
     bool isSubsetSum(vector<int>& arr, int sum) {
-
-        int n = arr.size();
-
-       
         vector<bool> dp(sum + 1, false);
 
-        
         dp[0] = true;
 
-        for(int i = 0; i < n; i++) {
-
-          
-            for(int j = sum; j >= arr[i]; j--) {
-
-                dp[j] = dp[j] || dp[j - arr[i]];
+        for (int x : arr) {
+            for (int s = sum; s >= x; s--) {
+                dp[s] = dp[s] || dp[s - x];
             }
         }
 
